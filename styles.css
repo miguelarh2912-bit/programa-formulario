@@ -1,0 +1,26 @@
+body{
+front-family: "Times New Roman", Times, serif;
+background-color: #F0F8FF;
+}
+.contenedor{
+width: 300px;
+margin: 120px auto;
+padding: 20px;
+background: White;
+border: 1px solid #48D1CC;
+text-align: center;
+}
+input{
+width: 90%;
+padding: 6px;
+margin: 5px;
+}
+input[type="submit"]{
+background:#4CAF50;
+color: White;
+border: none;
+cursor:pointer;
+}
+input[type="submit"]:hover{
+background:#45a049;
+}
